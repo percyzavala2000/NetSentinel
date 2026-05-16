@@ -9,6 +9,7 @@
     "build": "rimraf ./dist && tsc",
     "start": "npm run build && node dist/app.js"
   },
+  "type": "module",
   "keywords": [],
   "author": "",
   "license": "ISC",
